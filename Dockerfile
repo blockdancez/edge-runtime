@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1.4
 
-FROM rust:1.79.0-bookworm as builder
+FROM rust:1.80.1-bookworm as builder
 
 ARG TARGETPLATFORM
 ARG GIT_V_VERSION
